@@ -28,6 +28,7 @@ For example, assume there is a script (`/usr/local/bin/service-monitor`) for mon
 
 ```shell
 # /etc/sudoers
+Defaults env_keep += SSH_AUTH_SOCK
 %helpdesk ALL = (service) NOPASSWD:/usr/local/bin/service-monitor
 ```
 
